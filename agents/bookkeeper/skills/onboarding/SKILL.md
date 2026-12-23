@@ -50,7 +50,7 @@ you find easiest.
 
 **Composio (recommended).** A connector service that handles OAuth, so no keys
 get pasted anywhere and access is revocable from one dashboard.
-- Already using it? `composio link quickbooks`, then connect it to this profile.
+- Already using it? `composio link quickbooks`, then connect it to this agent.
 - New to it? Walk them through signup at composio.dev first. Do not assume an
   account exists — many owners installing you will never have heard of it.
 
