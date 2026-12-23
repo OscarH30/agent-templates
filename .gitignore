@@ -1,0 +1,10 @@
+# Company data never belongs in the templates
+brain/
+workspace/
+*.db
+.env
+.env.*
+*.mp4
+*.mov
+__pycache__/
+.DS_Store
